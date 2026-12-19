@@ -12,7 +12,7 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
     <article class="texto">
       <p class="eyebrow">Avisos del Radar de subvenciones</p>
       <h1>Política de privacidad</h1>
-      <p class="nota">Última revisión: 14 de noviembre de 2026</p>
+      <p class="nota">Última revisión: 19 de diciembre de 2026</p>
 
       <h2>Quién trata tus datos</h2>
       <p>
@@ -48,6 +48,11 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
         de ese día, para saber qué interesa. Esa cuenta no lleva ningún dato de quien la guarda.
       </p>
       <p>
+        Para saber cuánta gente visita la página se cuentan las visitas con Vercel Web Analytics,
+        sin cookies y sin identificarte: solo cifras de conjunto, como qué páginas se visitan, desde
+        qué país y con qué tipo de dispositivo. Esas cifras se guardan por días.
+      </p>
+      <p>
         De la IP desde la que te apuntas no se guarda la dirección, solo una huella cifrada
         (SHA-256), durante diez minutos, para frenar abusos. Después se borra.
       </p>
@@ -69,7 +74,7 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
       <h2>Quién más los trata</h2>
       <p>Para que el servicio funcione, estos proveedores tratan los datos por encargo:</p>
       <ul>
-        <li><a href="https://vercel.com/legal/privacy-policy">Vercel</a>, que aloja esta página y recibe los formularios.</li>
+        <li><a href="https://vercel.com/legal/privacy-policy">Vercel</a>, que aloja esta página, recibe los formularios y cuenta las visitas.</li>
         <li><a href="https://neon.com/privacy-policy">Neon</a>, que aloja la base de datos.</li>
         <li><a href="https://resend.com/legal/privacy-policy">Resend</a>, que envía los correos.</li>
         <li><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, donde se ejecuta cada mañana el reparto de las ayudas.</li>
